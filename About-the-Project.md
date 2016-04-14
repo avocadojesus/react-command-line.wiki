@@ -10,4 +10,12 @@ In this tutorial, we will be building a react/flux application which simulates t
 ## Live Demo
 Although this live demo has been dramatically adapted, it is still adequate to both simulate what we are building, as well as what it could become. you can find it here: [hackaholics](http://hackaholics.io).
 
+## By the end of this project i should
+* install a basic node server
+* clone this repository onto your local machine
+* get up and running with a basic FLUX application
+* understand the fundamental FLUX design concepts
+* understand how to implement each stage of the flux pattern
+* love reactjs <3333 (optional)
+
 
