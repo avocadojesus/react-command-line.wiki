@@ -1,5 +1,5 @@
 ##### repo: https://github.com/avocadojesus/react-command-line
-[alt avocadojesus](http://i12.photobucket.com/albums/a228/mortaljive/AvocadoJesus.gif)
+![alt avocadojesus](http://i12.photobucket.com/albums/a228/mortaljive/AvocadoJesus.gif)
 
 # Introduction
 I'm `avocadojesus` (i prefer to keep my internet identity anonymous, so i will not mention my real name here). I am a freelance web developer (currently taking clients/work by request). Currently, i am prototyping a virtual assistant application built in Rails and react/flux for an Irvine-based company, and prior to that I was a developer at `Critiqueit`, where I performed the role of a full stack engineer.
