@@ -1,4 +1,4 @@
-##### repo: https://github.com/avocadojesus/react-command-line
+*repo: https://github.com/avocadojesus/react-command-line*
 # About the Author
 ![alt avocadojesus](http://i12.photobucket.com/albums/a228/mortaljive/AvocadoJesus.gif)
 
